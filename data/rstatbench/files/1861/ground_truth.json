@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "resistance_2_5_series",
+  "value": 9,
+  "package": "ResistorArray",
+  "function_name": "Wu"
+}

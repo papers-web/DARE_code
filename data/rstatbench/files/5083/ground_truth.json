@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "discrimination_score",
+  "value": 0.637,
+  "package": "easyVerification",
+  "function_name": "Ens2AFC"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "compacted_cell_count",
+  "value": 2,
+  "package": "h3r",
+  "function_name": "compactCells"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "Ne_at_max_coverage",
+  "value": 8,
+  "package": "sommer",
+  "function_name": "neMarker"
+}

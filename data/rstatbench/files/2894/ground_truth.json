@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "lower_tolerance_limit",
+  "value": 7.3877,
+  "package": "tolerance",
+  "function_name": "paretotol.int"
+}

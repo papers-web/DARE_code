@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "df_ica$IC1[1]=0.5040647; df_ica$IC2[1]=-1.372758",
+  "package": "opticskxi",
+  "function_name": "fortify_ica"
+}

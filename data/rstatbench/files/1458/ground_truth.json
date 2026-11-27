@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_gpd_sample",
+  "value": 1.3465,
+  "package": "fExtremes",
+  "function_name": "rgpd"
+}

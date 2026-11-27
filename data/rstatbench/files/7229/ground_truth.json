@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "N2_mean",
+  "value": 0.0001,
+  "package": "gsw",
+  "function_name": "gsw_Nsquared"
+}

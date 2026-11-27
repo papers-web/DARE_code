@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "nrow",
+  "value": 35,
+  "package": "GaussSuppression",
+  "function_name": "SuppressKDisclosure"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "age_all_pvalue=0.0003;age_all_x2=21.4366; age_m_pvalue=0.0032; age_m_x2=15.8496; age_f_pvalue=0.1444; age_f_x2=6.8429",
+  "package": "nipnTK",
+  "function_name": "ageChildren"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "rsquared",
+  "value": 0.8985,
+  "package": "HuraultMisc",
+  "function_name": "compute_rsquared"
+}

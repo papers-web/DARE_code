@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_rho",
+  "value": 1,
+  "package": "seqinr",
+  "function_name": "rho"
+}

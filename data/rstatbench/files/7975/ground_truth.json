@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "density_at_mean",
+  "value": 0.5292,
+  "package": "GeneralizedHyperbolic",
+  "function_name": "dghyp"
+}

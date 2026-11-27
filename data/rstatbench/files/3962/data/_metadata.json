@@ -1,0 +1,7 @@
+{
+  "iris": {
+    "type": "csv",
+    "source": "package:datasets",
+    "dim": [150, 5]
+  }
+}

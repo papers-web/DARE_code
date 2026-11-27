@@ -1,0 +1,10 @@
+{
+  "type": "numeric",
+  "key": "mean",
+  "value": 2.1313,
+  "nrow": 10,
+  "ncol": 10,
+  "result_class": "matrix",
+  "package": "ioanalysis",
+  "function_name": "f.influence.total"
+}

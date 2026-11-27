@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_accessibility",
+  "value": 0.0142,
+  "package": "SpatialAcc",
+  "function_name": "ac"
+}

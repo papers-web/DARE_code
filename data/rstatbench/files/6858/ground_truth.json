@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "intercept_coef",
+  "value": 0.9925,
+  "package": "splitSelect",
+  "function_name": "splitSelect_coef"
+}

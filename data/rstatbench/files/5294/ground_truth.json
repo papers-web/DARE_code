@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "matrix_dimension",
+  "value": 20,
+  "package": "netregR",
+  "function_name": "build_exchangeable_matrix"
+}

@@ -1,0 +1,7 @@
+{
+  "fred_qd": {
+    "type": "csv",
+    "source": "package:BVAR",
+    "dim": [259, 233]
+  }
+}

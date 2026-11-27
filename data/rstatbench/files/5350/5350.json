@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "res$BarOmega=0.01643926",
+  "package": "MixSim",
+  "function_name": "overlap"
+}

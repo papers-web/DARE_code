@@ -1,0 +1,7 @@
+{
+  "tim8": {
+    "type": "csv",
+    "source": "package:BAMBI",
+    "dim": [490, 2]
+  }
+}

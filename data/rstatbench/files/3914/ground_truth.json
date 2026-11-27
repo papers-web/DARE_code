@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "sum_log_lik",
+  "value": -3.9206,
+  "package": "extras",
+  "function_name": "log_lik_gamma"
+}

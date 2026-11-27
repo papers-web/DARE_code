@@ -1,0 +1,6 @@
+{
+  "DARE (MiniLM)": {
+    "path": "models/dare_minilm",
+    "trust_remote_code": false
+  }
+}

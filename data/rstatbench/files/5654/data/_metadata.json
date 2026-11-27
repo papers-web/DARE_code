@@ -1,0 +1,7 @@
+{
+  "GrowthChart": {
+    "type": "csv",
+    "source": "explicit_data_call",
+    "dim": [533, 3]
+  }
+}

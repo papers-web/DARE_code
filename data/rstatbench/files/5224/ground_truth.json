@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "degree_sd",
+  "value": 0,
+  "package": "fastnet",
+  "function_name": "metric.degree.sd"
+}

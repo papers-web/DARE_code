@@ -1,0 +1,7 @@
+{
+  "gmt": {
+    "type": "csv",
+    "source": "package:Hapi",
+    "dim": [40546, 9]
+  }
+}

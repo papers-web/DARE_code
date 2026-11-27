@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "p_value",
+  "value": 1.0832e-12,
+  "package": "EpiForsk",
+  "function_name": "RATETest"
+}

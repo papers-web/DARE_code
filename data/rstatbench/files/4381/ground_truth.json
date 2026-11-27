@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "Delta_mean",
+  "value": 0.7042,
+  "package": "bayesm",
+  "function_name": "rhierLinearMixture"
+}

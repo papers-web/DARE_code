@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "gt_value=-0.2185",
+  "package": "sharpr2",
+  "function_name": "sharpr2"
+}

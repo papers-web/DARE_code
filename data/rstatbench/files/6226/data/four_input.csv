@@ -1,0 +1,5 @@
+"chrom","chromStart","chromEnd","coverage"
+"chr1",0,10,2
+"chr1",10,20,10
+"chr1",20,30,14
+"chr1",30,40,13

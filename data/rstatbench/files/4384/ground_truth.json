@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "num_draws",
+  "value": 2,
+  "package": "bayesm",
+  "function_name": "rhierMnlRwMixture"
+}

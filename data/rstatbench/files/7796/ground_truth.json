@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "choquet_integral",
+  "value": 0.62,
+  "package": "Rfmtool",
+  "function_name": "fm.Choquet"
+}

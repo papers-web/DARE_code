@@ -1,0 +1,7 @@
+{
+  "TNBC_pheno": {
+    "type": "csv",
+    "source": "package:funkycells",
+    "dim": [170171, 5]
+  }
+}

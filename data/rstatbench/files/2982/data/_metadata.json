@@ -1,0 +1,7 @@
+{
+  "auto": {
+    "type": "csv",
+    "source": "package:bsnsing",
+    "dim": [392, 8]
+  }
+}

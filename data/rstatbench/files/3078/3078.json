@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "mean_value=0.3561",
+  "package": "divDyn",
+  "function_name": "survivors"
+}

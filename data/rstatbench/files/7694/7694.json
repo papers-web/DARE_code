@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "res$results$rms=0.224868; res$results$chi=60.67872",
+  "package": "FactorAssumptions",
+  "function_name": "communalities_optimal_solution"
+}

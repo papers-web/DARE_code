@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "density",
+  "value": 0.0032,
+  "package": "NonNorMvtDist",
+  "function_name": "dmvmpareto1"
+}

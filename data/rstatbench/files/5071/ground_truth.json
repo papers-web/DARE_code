@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "n_snps",
+  "value": 5,
+  "package": "QCGWAS",
+  "function_name": "create_hapmap_reference"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "num_regions",
+  "value": 0,
+  "package": "ioanalysis",
+  "function_name": "agg.region"
+}

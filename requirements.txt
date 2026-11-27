@@ -1,0 +1,10 @@
+chromadb==1.5.2
+jupyter-client==8.6.3
+numpy
+openai==2.16.0
+pandas==2.3.2
+sentence-transformers==5.2.3
+torch>=2.8,<2.11
+tqdm
+transformers>=4.56,<6
+wandb

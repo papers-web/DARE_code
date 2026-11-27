@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_cdf",
+  "value": 0.7039,
+  "package": "CompPareto",
+  "function_name": "pcomppareto"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "max_value=2.677658",
+  "package": "PCFAM",
+  "function_name": "perfectwhiten"
+}

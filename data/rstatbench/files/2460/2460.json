@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "p.value[1]=0.001",
+  "package": "logcondens",
+  "function_name": "logconTwoSample"
+}

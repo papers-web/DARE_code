@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "nrow_corrected_imat",
+  "value": 7,
+  "package": "soilfoodwebs",
+  "function_name": "corrstoich"
+}

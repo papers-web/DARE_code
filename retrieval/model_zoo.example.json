@@ -1,0 +1,32 @@
+{
+  "DARE (MiniLM)": {
+    "path": "models/dare_minilm",
+    "query_prefix": null,
+    "document_prefix": null,
+    "trust_remote_code": false
+  },
+  "Base all-MiniLM-L6-v2": {
+    "path": "sentence-transformers/all-MiniLM-L6-v2",
+    "query_prefix": null,
+    "document_prefix": null,
+    "trust_remote_code": false
+  },
+  "Snowflake arctic-embed-l": {
+    "path": "Snowflake/snowflake-arctic-embed-l",
+    "query_prefix": "Represent this query for searching relevant passages: ",
+    "document_prefix": null,
+    "trust_remote_code": true
+  },
+  "BAAI bge-m3": {
+    "path": "BAAI/bge-m3",
+    "query_prefix": null,
+    "document_prefix": null,
+    "trust_remote_code": false
+  },
+  "E5 large v2": {
+    "path": "intfloat/e5-large-v2",
+    "query_prefix": "query: ",
+    "document_prefix": "passage: ",
+    "trust_remote_code": false
+  }
+}

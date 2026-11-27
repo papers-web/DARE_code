@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "res$ticker=A",
+  "package": "qmj",
+  "function_name": "market_profitability"
+}

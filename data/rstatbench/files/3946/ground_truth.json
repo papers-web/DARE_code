@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_residuals",
+  "value": -0.2924,
+  "package": "extras",
+  "function_name": "res_neg_binom"
+}

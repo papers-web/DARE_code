@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "filtered_signal_mean",
+  "value": 4.9952,
+  "package": "EMC2",
+  "function_name": "high_pass_filter"
+}

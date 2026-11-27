@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_deviance",
+  "value": 0.7014,
+  "package": "extras",
+  "function_name": "dev_pois_zi"
+}

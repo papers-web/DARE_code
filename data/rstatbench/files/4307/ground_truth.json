@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "eccentricity",
+  "value": 0.8869,
+  "package": "stabilo",
+  "function_name": "sttkeccentr"
+}

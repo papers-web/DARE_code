@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "vcov_trace",
+  "value": 1.655,
+  "package": "CoxBcv",
+  "function_name": "CoxBcv.fg"
+}

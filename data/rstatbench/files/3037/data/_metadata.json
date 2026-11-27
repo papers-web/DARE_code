@@ -1,0 +1,37 @@
+{
+  "sim_boundary_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [10000, 3]
+  },
+  "sim_dist_features_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [176, 3]
+  },
+  "sim_dist_threats_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [120, 5]
+  },
+  "sim_features_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [4, 3]
+  },
+  "sim_pu_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [100, 3]
+  },
+  "sim_sensitivity_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [8, 2]
+  },
+  "sim_threats_data": {
+    "type": "csv",
+    "source": "package:prioriactions",
+    "dim": [2, 3]
+  }
+}

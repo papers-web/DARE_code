@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_dyn_height",
+  "value": -5.9116,
+  "package": "gsw",
+  "function_name": "gsw_geo_strf_dyn_height_pc"
+}

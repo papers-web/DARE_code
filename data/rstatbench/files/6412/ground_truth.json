@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "point_estimate",
+  "value": 0.0494,
+  "package": "MCID",
+  "function_name": "pmcid"
+}

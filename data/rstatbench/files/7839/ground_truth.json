@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "sugeno_integral",
+  "value": 0.6,
+  "package": "Rfmtool",
+  "function_name": "fm.SugenoMob"
+}

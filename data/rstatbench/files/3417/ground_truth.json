@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "cdf_at_k5",
+  "value": 0.9618,
+  "package": "poibin",
+  "function_name": "ppoibin"
+}

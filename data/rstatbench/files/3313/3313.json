@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "best_aic=8300",
+  "package": "cglasso",
+  "function_name": "cglasso"
+}

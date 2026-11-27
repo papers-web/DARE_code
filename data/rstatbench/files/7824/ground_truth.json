@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mobius_sum_abs",
+  "value": 1.8,
+  "package": "Rfmtool",
+  "function_name": "fm.Mobius"
+}

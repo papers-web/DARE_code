@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_correlation",
+  "value": 0.8677,
+  "package": "rrda",
+  "function_name": "rrda.cv"
+}

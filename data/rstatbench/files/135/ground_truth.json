@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "residual_sum_abs",
+  "value": 0,
+  "package": "multivarious",
+  "function_name": "residualize"
+}

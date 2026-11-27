@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "ld_data$ld_start[1]=2740",
+  "package": "EHR",
+  "function_name": "processLastDose"
+}

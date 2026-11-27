@@ -1,0 +1,7 @@
+{
+  "aeAegypti": {
+    "type": "csv",
+    "source": "package:mlquantify",
+    "dim": [1800, 9]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "Female_lower_ci=-34.41489;Female_upper_ci=170.37910",
+  "package": "minque",
+  "function_name": "lmm.jack"
+}

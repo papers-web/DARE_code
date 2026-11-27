@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_aipw_score",
+  "value": 0.6958,
+  "package": "banditsCI",
+  "function_name": "aw_scores"
+}

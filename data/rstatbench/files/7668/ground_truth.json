@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "confidence_set_size",
+  "value": 0,
+  "package": "maclogp",
+  "function_name": "bms"
+}

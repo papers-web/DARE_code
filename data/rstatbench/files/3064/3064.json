@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "max_element=shal; max_count=574; max_percentage=78.52%",
+  "package": "divDyn",
+  "function_name": "affinity"
+}

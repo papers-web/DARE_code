@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_density",
+  "value": 0.1982,
+  "package": "extras",
+  "function_name": "dskewnorm"
+}

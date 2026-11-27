@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "num_features",
+  "value": 365,
+  "package": "penaltyLearning",
+  "function_name": "featureMatrix"
+}

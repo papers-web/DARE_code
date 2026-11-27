@@ -1,0 +1,7 @@
+{
+  "toy.FullIOTable": {
+    "type": "csv",
+    "source": "explicit_data_call",
+    "dim": [17, 21]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "total_selected_models",
+  "value": 0,
+  "package": "cglasso",
+  "function_name": "select_cglasso"
+}

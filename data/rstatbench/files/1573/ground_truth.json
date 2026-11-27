@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "sum_of_projections",
+  "value": 16.282,
+  "package": "GNE",
+  "function_name": "projector"
+}

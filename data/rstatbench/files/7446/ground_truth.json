@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "cvm_statistic",
+  "value": 100.76,
+  "package": "FitDynMix",
+  "function_name": "cvm_stat_M"
+}

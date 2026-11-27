@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "narrow.endemic.species[1]=105",
+  "package": "sperich",
+  "function_name": "getNarrowEndemics"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "latency_nrow",
+  "value": 100,
+  "package": "npcurePK",
+  "function_name": "latency_curepk"
+}

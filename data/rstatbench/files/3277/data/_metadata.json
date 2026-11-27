@@ -1,0 +1,12 @@
+{
+  "venice": {
+    "type": "csv",
+    "source": "explicit_data_call",
+    "dim": [51, 2]
+  },
+  "houses": {
+    "type": "csv",
+    "source": "explicit_data_call",
+    "dim": [26, 5]
+  }
+}

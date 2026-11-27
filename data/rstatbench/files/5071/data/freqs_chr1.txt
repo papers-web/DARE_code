@@ -1,0 +1,3 @@
+rs	chrom	pos	strand	build	center	protLSID	assayLSID	panelLSID	QC_code	refallele	refallele_freq	refallele_count	otherallele	otherallele_freq	otherallele_count	totalcount
+rs1000000	chr1	1000	+	NCBI36	perlegen	urn:lsid:perlegen.com:Protocol:Genotyping_1.0:2	urn:lsid:perlegen.com:Assay:25768_1.0:2	urn:lsid:dcc.hapmap.org:Panel:CEPH-30-trios:1	QC+	A	0.5	60	C	0.5	60	120
+rs1000001	chr1	2000	+	NCBI36	perlegen	urn:lsid:perlegen.com:Protocol:Genotyping_1.0:2	urn:lsid:perlegen.com:Assay:25768_1.0:2	urn:lsid:dcc.hapmap.org:Panel:CEPH-30-trios:1	QC+	C	0.6	72	G	0.4	48	120

@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "num_segments",
+  "value": 3,
+  "package": "PeakSegDisk",
+  "function_name": "PeakSegFPOP_file"
+}

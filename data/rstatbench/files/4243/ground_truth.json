@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mean_prediction",
+  "value": 4.5762,
+  "package": "frbs",
+  "function_name": "predict.frbs"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "reference",
+  "key": "ground_truth",
+  "value": "experimental_event_rate=0.41",
+  "package": "simtrial",
+  "function_name": "cut_data_by_event"
+}

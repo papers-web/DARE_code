@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "mse",
+  "value": 0.2068,
+  "package": "CPGLIB",
+  "function_name": "cpg"
+}

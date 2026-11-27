@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "epidemic_probability",
+  "value": 0.5037,
+  "package": "superspreading",
+  "function_name": "probability_epidemic"
+}

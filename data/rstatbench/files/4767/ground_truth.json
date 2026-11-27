@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "covariance_trace",
+  "value": 9.452,
+  "package": "PCFAM",
+  "function_name": "cov.function"
+}

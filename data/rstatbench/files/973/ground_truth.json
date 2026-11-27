@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "quantile_cdf_consistency_error",
+  "value": 1.5943e-13,
+  "package": "invgamma",
+  "function_name": "qinvgamma"
+}

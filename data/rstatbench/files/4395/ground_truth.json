@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "acceptance_rate",
+  "value": 0.4,
+  "package": "bayesm",
+  "function_name": "rordprobitGibbs"
+}

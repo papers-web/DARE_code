@@ -1,0 +1,7 @@
+{
+  "type": "numeric",
+  "key": "design_prior_mean",
+  "value": 0,
+  "package": "BayesRepDesign",
+  "function_name": "designPrior"
+}
