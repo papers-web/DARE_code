@@ -64,6 +64,14 @@ Run generated R code in an isolated environment.
 
 ### Run a task with DARE retrieval
 
+From the repository root, extract the bundled database before running with `--retrieval`:
+
+```sh
+unzip -n db/DARE_retrieval_database.zip
+```
+
+This restores `db/DARE_db/chroma.sqlite3` alongside the bundled ChromaDB vector index.
+
 ```sh
 python agent/run_rstatbench.py \
   --model "$R_AGENT_MODEL" \
